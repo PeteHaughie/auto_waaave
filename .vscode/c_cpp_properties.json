@@ -18,10 +18,8 @@
                 "${workspaceRoot}/../../../libs/openFrameworks/types",
                 "${workspaceRoot}/../../../libs/openFrameworks/utils",
                 "${workspaceRoot}/../../../libs/openFrameworks/video",
-                "${workspaceRoot}/../../../libs/boost/include",
                 "${workspaceRoot}/../../../libs/cairo/include/cairo",
                 "${workspaceRoot}/../../../libs/curl/include",
-                "${workspaceRoot}/../../../libs/fmod/include",
                 "${workspaceRoot}/../../../libs/FreeImage/include",
                 "${workspaceRoot}/../../../libs/freetype/include",
                 "${workspaceRoot}/../../../libs/glew/include",
@@ -54,7 +52,7 @@
                 "/System/Library/Frameworks",
                 "/Library/Frameworks"
             ],
-            "compilerPath": "/usr/local/bin/gcc-8",
+            "compilerPath": "/usr/local/bin/gcc-15",
             "cStandard": "c11",
             "cppStandard": "c++17"
         },

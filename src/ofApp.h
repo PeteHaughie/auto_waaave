@@ -14,6 +14,7 @@
 #include "ofxMidi.h"
 #include "ofxProcessFFT.h"
 #include "VideoInputManager.h"
+#include "AudioInputManager.h"
 
 class ofApp : public ofBaseApp, public ofxMidiListener
 {
@@ -51,12 +52,16 @@ public:
   ofFbo framebuffer1;
   ofFbo sharpenFramebuffer;
 
+  bool isFullscreen = true;
+
   void inputSetup();
   void inputUpdate();
   // ofVideoGrabber cam;
   VideoInputManager videoInputManager;
   unsigned long int camID = 0, prevCamID = 0;
   unsigned long int midiID = 0, prevMidiID = 0;
+  AudioInputManager audioInputManager;
+  void audioIn(ofSoundBuffer & buffer);
 
   void p_lockClear();
   void p_lockUpdate();
